@@ -1,4 +1,5 @@
-Welcome to the Praxis-Framework wiki!
+# Welcome to the Praxis-Framework wiki!
+
 # **Core Concepts**
 * [Knowledge](https://github.com/Balasubramanian-pg/Praxis-Framework/blob/main/01.%20Core%20Concepts/Knowledge.md)
 * [Method](https://github.com/Balasubramanian-pg/Praxis-Framework/blob/main/01.%20Core%20Concepts/Method.md)
@@ -32,8 +33,6 @@ Welcome to the Praxis-Framework wiki!
 * [Setting](https://github.com/Balasubramanian-pg/Praxis-Framework/blob/main/01.%20Core%20Concepts/Setting.md)
 * [Sponsorship Process](https://github.com/Balasubramanian-pg/Praxis-Framework/blob/main/01.%20Core%20Concepts/Sponsorship%20Process.md)
 
----
-
 # **Governance & Framework**
 * [Assurance](https://github.com/Balasubramanian-pg/Praxis-Framework/blob/main/02.%20Governance%20%26%20Framework/Assurance.md)
 * [Govern A Portfolio](https://github.com/Balasubramanian-pg/Praxis-Framework/blob/main/02.%20Governance%20%26%20Framework/Govern%20A%20Portfolio.md)
@@ -44,8 +43,6 @@ Welcome to the Praxis-Framework wiki!
 * [Provide Assurance](https://github.com/Balasubramanian-pg/Praxis-Framework/blob/main/02.%20Governance%20%26%20Framework/Provide%20Assurance.md)
 * [Sponsor A Project](https://github.com/Balasubramanian-pg/Praxis-Framework/blob/main/02.%20Governance%20%26%20Framework/Sponsor%20A%20Project%20Or%20Programme.md)
 * [Sponsorship](https://github.com/Balasubramanian-pg/Praxis-Framework/blob/main/02.%20Governance%20%26%20Framework/Sponsorship.md)
-
----
 
 # **Processes**
 * [Context of Governance](https://github.com/Balasubramanian-pg/Praxis-Framework/blob/main/03.%20Processes/Context%20of%20Governance%20process.md)
@@ -59,8 +56,6 @@ Welcome to the Praxis-Framework wiki!
 * [Overview of Co-ordination](https://github.com/Balasubramanian-pg/Praxis-Framework/blob/main/03.%20Processes/Overview%20of%20Co-ordination%20process.md)
 * [Project & Programme Mgmt](https://github.com/Balasubramanian-pg/Praxis-Framework/blob/main/03.%20Processes/Project%20%26%20Programme%20Management.md)
 * [Purpose of Change Plan](https://github.com/Balasubramanian-pg/Praxis-Framework/blob/main/03.%20Processes/Purpose%20of%20Change%20management%20plan.md)
-
----
 
 # **Management Areas**
 
@@ -142,8 +137,6 @@ Welcome to the Praxis-Framework wiki!
 * [Manage Schedule Comp](https://github.com/Balasubramanian-pg/Praxis-Framework/blob/main/04.%20Management%20Areas/Manage%20the%20Schedule%20Competency.md)
 * [Purpose of Competency](https://github.com/Balasubramanian-pg/Praxis-Framework/blob/main/04.%20Management%20Areas/Purpose%20of%20the%20Competency.md)
 
----
-
 # **Competencies & Skills**
 * [Capability](https://github.com/Balasubramanian-pg/Praxis-Framework/blob/main/05.%20Competencies%20%26%20Skills/Capability.md)
 * [Competence](https://github.com/Balasubramanian-pg/Praxis-Framework/blob/main/05.%20Competencies%20%26%20Skills/Competence.md)
@@ -161,8 +154,6 @@ Welcome to the Praxis-Framework wiki!
 * [Process Competencies](https://github.com/Balasubramanian-pg/Praxis-Framework/blob/main/05.%20Competencies%20%26%20Skills/Process%20Competencies.md)
 * [Solution Architecture](https://github.com/Balasubramanian-pg/Praxis-Framework/blob/main/05.%20Competencies%20%26%20Skills/Solution%20Architecture.md)
 * [Teamwork](https://github.com/Balasubramanian-pg/Praxis-Framework/blob/main/05.%20Competencies%20%26%20Skills/Teamwork.md)
-
----
 
 # **Documentation & Artefacts**
 * [Business Case Mgmt](https://github.com/Balasubramanian-pg/Praxis-Framework/blob/main/06.%20Documentation%20%26%20Artefacts/Business%20case%20management.md)
@@ -191,8 +182,6 @@ Welcome to the Praxis-Framework wiki!
 * [Support](https://github.com/Balasubramanian-pg/Praxis-Framework/blob/main/06.%20Documentation%20%26%20Artefacts/Support.md)
 * [Uncertainty & Agility](https://github.com/Balasubramanian-pg/Praxis-Framework/blob/main/06.%20Documentation%20%26%20Artefacts/Uncertainty%20And%20Agility.md)
 
----
-
 # **Portfolio Management**
 * [Co-ordinate Portfolio](https://github.com/Balasubramanian-pg/Praxis-Framework/blob/main/07.%20Portfolio%20Management/Co-ordinate%20A%20Portfolio.md)
 * [Communities Of Practice](https://github.com/Balasubramanian-pg/Praxis-Framework/blob/main/07.%20Portfolio%20Management/Communities%20Of%20Practice.md)
@@ -205,8 +194,6 @@ Welcome to the Praxis-Framework wiki!
 * [Specification](https://github.com/Balasubramanian-pg/Praxis-Framework/blob/main/07.%20Portfolio%20Management/Specification.md)
 * [Sustainability](https://github.com/Balasubramanian-pg/Praxis-Framework/blob/main/07.%20Portfolio%20Management/Sustainability.md)
 * [Vision Statement](https://github.com/Balasubramanian-pg/Praxis-Framework/blob/main/07.%20Portfolio%20Management/Vision%20Statement.md)
-
----
 
 # **Delivery & Lifecycle**
 * [Close Project](https://github.com/Balasubramanian-pg/Praxis-Framework/blob/main/08.%20Delivery%20%26%20Lifecycle/Close%20a%20project%20or%20programme.md)
@@ -225,8 +212,6 @@ Welcome to the Praxis-Framework wiki!
 * [What is Control](https://github.com/Balasubramanian-pg/Praxis-Framework/blob/main/08.%20Delivery%20%26%20Lifecycle/What%20does%20Control%20Mean.md)
 * [Work Within A Team](https://github.com/Balasubramanian-pg/Praxis-Framework/blob/main/08.%20Delivery%20%26%20Lifecycle/Work%20Within%20A%20Team.md)
 
----
-
 # **Maturity Models**
 * [Capability Maturity](https://github.com/Balasubramanian-pg/Praxis-Framework/blob/main/09.%20Maturity%20Models/Capability%20Maturity.md)
 * [Change Log](https://github.com/Balasubramanian-pg/Praxis-Framework/blob/main/09.%20Maturity%20Models/Change%20log.md)
@@ -238,13 +223,9 @@ Welcome to the Praxis-Framework wiki!
 * [Maturity Levels 4 And 5](https://github.com/Balasubramanian-pg/Praxis-Framework/blob/main/09.%20Maturity%20Models/Maturity%20Levels%204%20And%205.md)
 * [Resource Maturity](https://github.com/Balasubramanian-pg/Praxis-Framework/blob/main/09.%20Maturity%20Models/Resource%20Management%20Capability%20Maturity.md)
 
----
-
 # **General Principles**
 * [Ethics](https://github.com/Balasubramanian-pg/Praxis-Framework/blob/main/10.%20General%20Principles/Ethics.md)
 * [Org Management](https://github.com/Balasubramanian-pg/Praxis-Framework/blob/main/10.%20General%20Principles/General%20Principles%20of%20Organisation%20Management.md)
-
----
 
 # **Investment & Benefits**
 * [Risk Competency Notes](https://github.com/Balasubramanian-pg/Praxis-Framework/blob/main/11.%20Investment%20%26%20Benefits/Comprehensive%20Study%20Notes%20Manage%20Risk%20Competency.md)
